@@ -1,0 +1,30 @@
+/* 1. Selector de clase: afecta a la caja grande */
+.tarjeta {
+    background-color: #f0f0f0; /* Color de fondo */
+    width: 300px;              /* Ancho de la caja */
+    border: 2px solid #333;    /* BORDE: la línea de afuera */
+    padding: 20px;             /* PADDING: espacio entre el borde y el texto (adentro) */
+    margin: 50px auto;         /* MARGIN: espacio afuera de la caja (para centrarla) */
+    text-align: center;        /* Centrar el texto */
+    border-radius: 15px;       /* Bordes redondeados */
+}
+
+/* 2. Estilo para la foto */
+.foto {
+    border-radius: 50%;        /* Hace la foto circular */
+    border: 3px solid blue;
+}
+
+/* 3. Estilo para el botón */
+.boton {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;        /* Espacio interno del botón */
+    border: none;
+    cursor: pointer;           /* Cambia el mouse a la manito */
+}
+
+/* 4. Efecto cuando pasas el mouse (Hover) */
+.boton:hover {
+    background-color: darkblue;
+}

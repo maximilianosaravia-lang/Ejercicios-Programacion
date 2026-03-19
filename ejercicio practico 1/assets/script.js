@@ -1,0 +1,1 @@
+document.writeln(" <h1> hola mundo </h1> ")

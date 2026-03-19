@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Práctica Semántica</title>
+</head>
+<body>
+    <header>
+        <h1>Documento principal</h1>
+        <nav> <a href="#">Inicio</a> | <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main> <section>
+            <h2>Imagen de perfil</h2> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Emblema_del_Club_Universidad_de_Chile.png/250px-Emblema_del_Club_Universidad_de_Chile.png" 
+                 alt="Escudo del Club Universidad de Chile">
+            <p>Este es el emblema del club solicitado.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de registro</h2>
+            <div>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre">
+            </div>
+
+            <p>Selecciona una opción:</p>
+            <input type="radio" id="dir" name="opcion" value="direccion">
+            <label for="dir">Dirección</label>
+            
+            <input type="radio" id="trans" name="opcion" value="transporte">
+            <label for="trans">Transporte</label>
+            
+            <input type="radio" id="empl" name="opcion" value="empleado">
+            <label for="empl">Empleado</label>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Mi primer sitio semántico</p>
+    </footer>
+</body>
+</html>

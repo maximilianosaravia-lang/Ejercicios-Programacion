@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Hace que el sitio sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <!-- CDN oficial: carga todos los estilos del framework -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap JS (incluye Popper para navbar, collapse, etc.) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>Ejemplo con bootstrap</title>
+  </head>
+
+  <!-- 
+    Clases del body:
+    - d-flex: activa flexbox para layout flexible
+    - flex-column: orienta los elementos en columna (vertical)
+    - min-vh-100: altura mínima del 100% del viewport (pantalla)
+  -->
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Navbar - Menu de navegación -->
+
+    <!-- 
+      Clases del navbar:
+      - navbar: clase base para la barra de navegación
+      - navbar-expand-lg: se expande en pantallas grandes (lg), se colapsa en móvil
+      - navbar-dark: tema oscuro con texto claro
+      - bg-primary: fondo con color primario azul
+    -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <!-- 
+        container-fluid: contenedor que ocupa el 100% del ancho disponible
+      -->
+      <div class="container-fluid">
+        <!-- 
+          navbar-brand: elemento logo/marca de la navegación
+        -->
+        <a class="navbar-brand" href="#">Mi Sitio</a>
+
+        <!-- 
+          Botón toggler para móvil:
+          - navbar-toggler: botón que abre/cierra el menú en dispositivos pequeños
+          - data-bs-toggle="collapse": activa la funcionalidad de colapso
+          - data-bs-target="#menu": indica qué elemento colapsar (el div con id="menu")
+        -->
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <!-- 
+            navbar-toggler-icon: ícono del hamburguesa menu
+          -->
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- 
+          Contenedor colapsable del menú:
+          - collapse: clase que permite ocultar/mostrar el contenido
+          - navbar-collapse: específico para navbars, se colapsa en pantallas pequeñas
+          - id="menu": identificador para vincularse con el botón toggler
+        -->
+        <div class="collapse navbar-collapse" id="menu">
+          <!-- 
+            Lista de navegación:
+            - navbar-nav: contenedor de la lista de items del navbar
+            - ms-auto: margin-start auto, coloca el menú a la derecha
+          -->
+          <ul class="navbar-nav ms-auto">
+            <!-- 
+              Items del menú:
+              - nav-item: contenedor de cada elemento del menú
+              - nav-link: clase para los enlaces dentro del navbar
+            -->
+            <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sección Hero - Contenido principal destacado -->
+
+    <!-- 
+      Contenedor principal:
+      - container: contenedor con ancho máximo según el breakpoint
+      - text-center: centra el contenido horizontal y el texto
+      - py-5: padding vertical (arriba y abajo) de 3rem (48px)
+    -->
+    <div class="container text-center py-5">
+      <!-- 
+        Encabezado principal:
+        - display-4: tipografía muy grande (estilo encabezado destacado)
+        - text-primary: color azul principal definido en Bootstrap
+      -->
+      <h1 class="display-4 text-primary">Bienvenidos a Bootstrap</h1>
+
+      <!-- 
+        Párrafo de descripción:
+        - lead: clase que destaca el texto, aumenta tamaño y espaciado
+        - text-secondary: color gris secundario predefinido en Bootstrap
+      -->
+      <p class="lead text-secondary">
+        Ejercicio de práctica con los componentes principales
+      </p>
+
+      <!-- 
+        Botón principal:
+        - btn: clase base para todos los botones en Bootstrap
+        - btn-success: botón con fondo verde (color de éxito)
+      -->
+      <button class="btn btn-success">Comenzar</button>
+      
+    </div>
+
+    <div class="container">
+     <div class="col-md-4 col-xl-3 mb-3">
+      <div class="card">
+       <img src="#" alt="imagen x" class="car-img-top">
+       <div class="card-body">
+        <h5 class="card-tittle">CARD 3</h5>
+        <P class="card-text"> contenido de ejemplo de la tarjeta 3 </P>
+        <a href="#" class="btn btn-primary"> Ir a tal lugar</a>
+       </div>     
+
+
+      </div>
+
+     </div>
+
+
+    </div>
+  </body>
+</html>
